@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-export default function ThreadsSniperLanding() {
+export default function SearchIQLanding() {
   const [activeShot, setActiveShot] = useState(0);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
@@ -53,7 +53,7 @@ export default function ThreadsSniperLanding() {
           <div style={{ width:36, height:36, display:"flex", alignItems:"center", justifyContent:"center", borderRadius:10, background:"rgba(0,102,255,0.1)" }}>
             <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#0066FF" strokeWidth="2"/><circle cx="14" cy="14" r="4" fill="#0066FF"/><line x1="14" y1="1" x2="14" y2="8" stroke="#0066FF" strokeWidth="1.5"/><line x1="14" y1="20" x2="14" y2="27" stroke="#0066FF" strokeWidth="1.5"/><line x1="1" y1="14" x2="8" y2="14" stroke="#0066FF" strokeWidth="1.5"/><line x1="20" y1="14" x2="27" y2="14" stroke="#0066FF" strokeWidth="1.5"/></svg>
           </div>
-          <span style={{ fontSize:18, fontWeight:700, letterSpacing:"-0.3px" }}>Threads<span style={{ color:"#0066FF" }}>Sniper</span><span style={{ color:"#555", fontSize:12, fontWeight:400 }}>.io</span></span>
+          <span style={{ fontSize:18, fontWeight:700, letterSpacing:"-0.3px" }}>Search<span style={{ color:"#0066FF" }}>.IQ</span></span>
         </div>
         <div style={{ display:"flex", alignItems:"center", gap:6 }}>
           <span style={{ width:8, height:8, borderRadius:"50%", background:"#0066FF", animation:"pulse 2s infinite" }}/>
@@ -76,7 +76,7 @@ export default function ThreadsSniperLanding() {
 
         {/* SUBHEAD — fear-focused */}
         <p style={{ fontSize:"clamp(16px, 2.5vw, 20px)", color:"#888", lineHeight:1.6, maxWidth:620, margin:"0 auto 16px" }}>
-          While you're scrolling, <span style={{ color:"#ff4757", fontWeight:600 }}>47 other creators already applied</span>. ThreadsSniper.io scans Threads posts in real time so you never miss a gig again.
+          While you're scrolling, <span style={{ color:"#ff4757", fontWeight:600 }}>47 other creators already applied</span>. Search.IQ scans Threads posts in real time so you never miss a gig again.
         </p>
 
         {/* WAITLIST FORM */}
@@ -143,7 +143,7 @@ export default function ThreadsSniperLanding() {
                 <span style={{ width:10, height:10, borderRadius:"50%", background:"#28c840" }}/>
               </div>
               <div style={{ flex:1, display:"flex", justifyContent:"center" }}>
-                <div style={{ background:"rgba(255,255,255,0.04)", borderRadius:6, padding:"4px 16px", fontSize:11, color:"#555", fontFamily:"'JetBrains Mono', monospace" }}>app.threadssniper.io</div>
+                <div style={{ background:"rgba(255,255,255,0.04)", borderRadius:6, padding:"4px 16px", fontSize:11, color:"#555", fontFamily:"'JetBrains Mono', monospace" }}>Search.IQ</div>
               </div>
             </div>
 
@@ -153,7 +153,7 @@ export default function ThreadsSniperLanding() {
                   <div style={{ width:32, height:32, borderRadius:8, background:"rgba(0,102,255,0.1)", display:"flex", alignItems:"center", justifyContent:"center" }}>
                     <svg width="16" height="16" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="#0066FF" strokeWidth="2"/><circle cx="14" cy="14" r="4" fill="#0066FF"/></svg>
                   </div>
-                  <span style={{ fontSize:16, fontWeight:700 }}>Threads<span style={{ color:"#0066FF" }}>Sniper</span></span>
+                  <span style={{ fontSize:16, fontWeight:700 }}>Search<span style={{ color:"#0066FF" }}>.IQ</span></span>
                   <div style={{ marginLeft:"auto", display:"flex", gap:6 }}>
                     <span style={{ padding:"4px 12px", borderRadius:20, fontSize:10, background:"rgba(0,102,255,0.08)", color:"#0066FF", border:"1px solid rgba(0,102,255,0.15)" }}>3 scans</span>
                     <span style={{ padding:"4px 12px", borderRadius:20, fontSize:10, background:"rgba(255,224,51,0.08)", color:"#ffe033", border:"1px solid rgba(255,224,51,0.15)" }}>18 leads</span>
@@ -238,7 +238,7 @@ export default function ThreadsSniperLanding() {
         </div>
         <div style={{ display:"grid", gridTemplateColumns:"repeat(auto-fit, minmax(250px, 1fr))", gap:14 }}>
           {[
-            { icon:"🎯", title:"Find gigs before they blow up", desc:"ThreadsSniper scans hundreds of Threads posts and surfaces paid opportunities in MY & SG before everyone else finds them." },
+            { icon:"🎯", title:"Find gigs before they blow up", desc:"Search.IQ scans hundreds of Threads posts and surfaces paid opportunities in MY & SG before everyone else finds them." },
             { icon:"📇", title:"Every contact. One click.", desc:"Emails, phone numbers, and DM handles extracted automatically from every post. No more screenshot-and-squint." },
             { icon:"💰", title:"Know the pay before you apply", desc:"Budgets and rates detected instantly — RM or USD. Filter and sort by pay so you never waste time on lowball gigs." },
             { icon:"⚡", title:"First to apply. First to get hired.", desc:"Pre-written outreach templates auto-filled per gig. Copy, paste, send. You're reaching out while others are still scrolling." },
@@ -269,7 +269,7 @@ export default function ThreadsSniperLanding() {
             {
               name: "Aina R.", role: "UGC Creator · KL", initial: "A", grad:["#f093fb","#f5576c"],
               stars: 5,
-              text: "I used to spend 3-4 hours a day scrolling Threads looking for gig posts. With ThreadsSniper I found 6 leads in my first scan. Already booked 2 of them. This is a game changer.",
+              text: "I used to spend 3-4 hours a day scrolling Threads looking for gig posts. With Search.IQ I found 6 leads in my first scan. Already booked 2 of them. This is a game changer.",
             },
             {
               name: "Darren T.", role: "Freelance Model · SG", initial: "D", grad:["#0066FF","#00b4d8"],
@@ -289,7 +289,7 @@ export default function ThreadsSniperLanding() {
             {
               name: "Farah Z.", role: "UGC Creator · JB", initial: "F", grad:["#fa709a","#fee140"],
               stars: 5,
-              text: "I went from applying to maybe 2-3 gigs a week to 10+ in my first day using ThreadsSniper. The Quick Apply templates save so much time. My response rate has gone up too.",
+              text: "I went from applying to maybe 2-3 gigs a week to 10+ in my first day using Search.IQ. The Quick Apply templates save so much time. My response rate has gone up too.",
             },
             {
               name: "Marcus L.", role: "Fitness Model · SG", initial: "M", grad:["#f5af19","#f12711"],
@@ -330,7 +330,7 @@ export default function ThreadsSniperLanding() {
         <h2 style={{ fontSize:"clamp(24px, 4vw, 36px)", fontWeight:800, marginBottom:8, letterSpacing:"-0.5px" }}>
           Every minute you wait,<br/><span style={{ color:"#0066FF" }}>someone else gets the gig.</span>
         </h2>
-        <p style={{ fontSize:15, color:"#666", marginBottom:28 }}>Join the waitlist. Be first when ThreadsSniper.io launches.</p>
+        <p style={{ fontSize:15, color:"#666", marginBottom:28 }}>Join the waitlist. Be first when Search.IQ launches.</p>
 
         {/* Avatar stack + stars repeated */}
         <div style={{ display:"flex", alignItems:"center", justifyContent:"center", gap:14, marginBottom:24 }}>
@@ -375,7 +375,7 @@ export default function ThreadsSniperLanding() {
 
       {/* ─── FOOTER ─── */}
       <footer style={{ textAlign:"center", padding:"20px 32px", borderTop:"1px solid rgba(255,255,255,0.04)", fontSize:11, color:"#333", fontFamily:"'JetBrains Mono', monospace" }}>
-        ThreadsSniper.io © 2026 · Built for creators in SEA
+        Search.IQ © 2026 · Built for creators in SEA
       </footer>
     </div>
   );

@@ -1,10 +1,10 @@
-# ThreadsSniper.io — Landing Page
+# Search.IQ — Landing Page
 
 ## Deploy to Vercel (5 minutes)
 
 ### Step 1: Push to GitHub
 1. Go to https://github.com/new
-2. Name: `threadssniper-landing`
+2. Name: `search-iq-landing`
 3. Keep it Public or Private (your choice)
 4. Click "Create repository"
 5. You'll see instructions — follow "upload an existing file"
@@ -15,10 +15,10 @@
 1. Go to https://vercel.com and click "Sign Up"
 2. Sign up with your GitHub account
 3. Click "Add New..." → "Project"
-4. Find `threadssniper-landing` in your repos → click "Import"
+4. Find `search-iq-landing` in your repos → click "Import"
 5. Leave all settings as default (Vercel auto-detects Vite)
 6. Click "Deploy"
-7. Wait ~1 minute — you'll get a URL like `threadssniper-landing.vercel.app`
+7. Wait ~1 minute — you'll get a URL like `search-iq-landing.vercel.app`
 
 ### Step 3: Fix Google Form Entry IDs
 The form currently has placeholder entry IDs. To make submissions work:
@@ -31,7 +31,7 @@ The form currently has placeholder entry IDs. To make submissions work:
    `"entry.1036498498": name, "entry.1280408498": email`
 
 ### Step 4 (Optional): Custom Domain
-1. Buy a domain (Namecheap, GoDaddy, Cloudflare — threadssniper.io recommended)
+1. Buy a domain (Namecheap, GoDaddy, Cloudflare — a Search.IQ domain recommended)
 2. In Vercel dashboard → your project → Settings → Domains
 3. Add your domain and follow the DNS instructions
 
@@ -43,4 +43,4 @@ The form currently has placeholder entry IDs. To make submissions work:
 ## Files
 - `src/App.jsx` — The entire landing page
 - `index.html` — Entry point with SEO meta tags
-- `public/favicon.svg` — ThreadsSniper logo favicon
+- `public/favicon.svg` — Search.IQ logo favicon
