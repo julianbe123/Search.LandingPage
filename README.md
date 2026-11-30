@@ -44,3 +44,11 @@ The form currently has placeholder entry IDs. To make submissions work:
 - `src/App.jsx` — The entire landing page
 - `index.html` — Entry point with SEO meta tags
 - `public/favicon.svg` — Search.IQ logo favicon
+
+## Changing the pre-sale settings (no coding needed)
+Open `App.jsx` on GitHub, press the pencil icon, and edit the **EASY SETTINGS** box at the top:
+- `youtubeVideoId`: the part after `watch?v=` in your YouTube link.
+- `paymentLink`: your ToyyibPay / Billplz / Stripe payment link.
+- `price`, `normalPrice`, `foundingSpots`, `launchDate`, `refundDays`, `contactEmail`.
+
+Press **Commit changes**. Vercel redeploys the site in about a minute. Sign-ups still go to the existing Google Form / Sheet.
