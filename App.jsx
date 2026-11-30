@@ -11,11 +11,11 @@ const SETTINGS = {
   // Leave it as "" until the video is uploaded (a placeholder shows instead).
   youtubeVideoId: "",
 
-  // Paste your payment link here (ToyyibPay, Billplz, Stripe, etc.).
+  // Paste your Stripe Payment Link here (starts with https://buy.stripe.com/).
   // Leave it as "" and the page says payment opens soon instead.
   paymentLink: "",
 
-  price: "RM19",              // founding price per month
+  price: "RM20",              // founding price per month
   normalPrice: "RM29",        // price after launch, for non-founders
   foundingSpots: 20,          // how many founding spots you offer
   launchDate: "1 January 2027",
@@ -152,7 +152,7 @@ export default function SearchIQLanding() {
     { q: "What if I don't like it?", a: `Ask for a refund within ${SETTINGS.refundDays} days of launch and you get your money back.` },
     { q: "Who is it for?", a: "Models, TVC talents and actors in Malaysia who find work through Threads and are tired of scrolling for it." },
     { q: "Can I cancel later?", a: "Yes. It's month to month. Cancel any time. Your founding price stays locked only while you stay subscribed." },
-    { q: "How do I pay?", a: "By FPX online banking, e-wallet or card, through a secure Malaysian payment page. Search.IQ never sees your card or bank details." },
+    { q: "How do I pay?", a: "By FPX online banking or card, through Stripe's secure checkout page. Search.IQ never sees your card or bank details." },
   ];
   if (SETTINGS.contactEmail) {
     faqs.push({ q: "I have another question.", a: `Email me at ${SETTINGS.contactEmail} and I'll reply personally.` });
